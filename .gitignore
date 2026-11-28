@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw data (re-fetched from OpenML by data.load_raw())
+data/
+
+# Docker volumes
+prometheus_data/
+grafana_data/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# CatBoost training logs
+catboost_info/
+
+# Office lock files
+~$*

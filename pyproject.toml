@@ -1,0 +1,70 @@
+[project]
+name = "data-drift-monitor"
+version = "0.1.0"
+description = "Data drift monitoring with Evidently, CatBoost and Prometheus"
+authors = [{ name = "Vladimir" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "pandas>=3.0,<3.1",
+    "numpy>=1.26,<2",
+    "scikit-learn>=1.5",
+    "catboost>=1.2",
+    "evidently>=0.7",
+    "prometheus-client>=0.20",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "requests>=2.31",
+    "python-pptx>=0.6",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "joblib>=1.4",
+]
+
+[project.scripts]
+drift-train = "driftmonitor.train:main"
+drift-serve = "driftmonitor.service:main"
+drift-pipeline = "driftmonitor.pipeline:main"
+drift-evaluate = "driftmonitor.evaluate:main"
+drift-presentation = "driftmonitor.presentation:main"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.6",
+    "mypy>=1.10",
+    "pytest>=8.2",
+    "types-requests>=2.31",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+]
+
+[tool.poetry]
+packages = [{ include = "driftmonitor", from = "src" }]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "C4", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+check_untyped_defs = true
+disallow_incomplete_defs = false
+exclude = ["notebooks", "reports"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

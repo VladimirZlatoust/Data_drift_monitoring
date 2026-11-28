@@ -1,0 +1,11 @@
+pandas>=3.0,<3.1
+numpy>=1.26,<2
+pyarrow>=16,<17
+scikit-learn>=1.5
+catboost>=1.2
+evidently>=0.7
+prometheus-client>=0.20
+fastapi>=0.110
+uvicorn[standard]>=0.29
+requests>=2.31
+joblib>=1.4

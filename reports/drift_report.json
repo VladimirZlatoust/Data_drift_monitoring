@@ -1,0 +1,24 @@
+{
+  "DriftedColumnsCount(columns=age,fnlwgt,education_num,capital_gain,capital_loss,hours_per_week,workclass,education,marital_status,occupation,relationship,race,sex,native_country,drift_share=0.5,cat_method=chisquare,num_method=ks,cat_threshold=0.05,num_threshold=0.05)": {
+    "count": 12.0,
+    "share": 0.8571428571428571
+  },
+  "ValueDrift(column=age,method=ks,threshold=0.05)": 0.0,
+  "ValueDrift(column=fnlwgt,method=ks,threshold=0.05)": 0.49109630287270434,
+  "ValueDrift(column=education_num,method=ks,threshold=0.05)": 3.612594059764426e-19,
+  "ValueDrift(column=capital_gain,method=ks,threshold=0.05)": 7.013365001576297e-06,
+  "ValueDrift(column=capital_loss,method=ks,threshold=0.05)": 0.5026890413169035,
+  "ValueDrift(column=hours_per_week,method=ks,threshold=0.05)": 5.5762240910800815e-11,
+  "ValueDrift(column=workclass,method=chisquare,threshold=0.05)": 1.360269735831147e-10,
+  "ValueDrift(column=education,method=chisquare,threshold=0.05)": 8.879692062805502e-45,
+  "ValueDrift(column=marital_status,method=chisquare,threshold=0.05)": 1.1283822544541239e-57,
+  "ValueDrift(column=occupation,method=chisquare,threshold=0.05)": 1.417742066926869e-23,
+  "ValueDrift(column=relationship,method=chisquare,threshold=0.05)": 2.0851207719441875e-59,
+  "ValueDrift(column=race,method=chisquare,threshold=0.05)": 0.006118822197654222,
+  "ValueDrift(column=sex,method=chisquare,threshold=0.05)": 1.4965762361163626e-24,
+  "ValueDrift(column=native_country,method=chisquare,threshold=0.05)": 0.00019089720921281977,
+  "DriftedColumnsCount(drift_share=0.5)": {
+    "count": 1.0,
+    "share": 0.06666666666666667
+  }
+}

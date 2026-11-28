@@ -1,0 +1,6 @@
+{
+  "F1Score(classification_name=default,conf_matrix=True)": 0.7595141700404858,
+  "Precision(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)": 0.8496376811594203,
+  "Recall(classification_name=default,conf_matrix=True,pr_curve=False,pr_table=False)": 0.6866764275256223,
+  "RocAuc(classification_name=default,roc_curve=True,pr_table=False)": 0.9320163463995426
+}
