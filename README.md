@@ -14,7 +14,6 @@
 7. Экспортирует метрики в **Prometheus** через FastAPI `/metrics`.
 8. Настраивает **Alertmanager** и алерты; оповещения уходят в webhook-приёмник.
 9. Дашборд **Grafana** («Data Drift Monitoring», http://localhost:3000) с 4 ключевыми панелями (**Prediction Drift**, **Top-5 PSI признаков**, **F1 / ROC AUC / Accuracy** с порогом `0.85`, **Fairness DI** по `sex` и `race`), верхней KPI-полосой и блоком **P-value of features**.
-10. Генерирует базовую (`reports/presentation.pptx`) и Hi-Tech (`reports/presentation_hitech.pptx`, 15 слайдов со скриншотом живого дашборда Grafana) презентации.
 
 
 ## Архитектура
