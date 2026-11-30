@@ -90,14 +90,12 @@ src/driftmonitor/
   service.py          # FastAPI-сервис + Prometheus метрики
   pipeline.py         # end-to-end конвейер
   charts.py           # графики для презентации
-  presentation.py     # генерация .pptx и .md презентации
-
+ 
 prometheus/           # prometheus.yml + alerts.yml
 alertmanager/         # alertmanager.yml
 grafana/              # provisioning (uid: prometheus) + дашборд Data Drift Monitoring
 scripts/
   notify_receiver.py           # приёмник оповещений
-  build_hitech_presentation.py # генератор Hi-Tech презентации (15 слайдов)
 ```
 
 ## Дашборд Grafana («Data Drift Monitoring»)
